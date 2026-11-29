@@ -2,10 +2,6 @@
 
 A GitOps platform built from scratch on a single laptop (MacBook Pro M1, 16 GB), using only free tools. A real three-tier app (web, FastAPI, MySQL) runs in three environments on Kubernetes, with every change flowing through Git.
 
-## How I built this
-
-I built this as a guided learning project, working step by step with Claude (an AI assistant) as a tutor and pair programmer. Claude suggested commands and drafted much of the YAML, Helm and OpenTofu code. I ran every command on my own machine, hit the errors, diagnosed and fixed them, and made the design choices recorded in the ADRs. `NOTES.md` is my running log (including mistakes), and `docs/evidence/` holds my screenshots from each phase.
-
 Application code lives in a separate repo: [gitops-demo-app](https://github.com/DAMMYTJ/gitops-demo-app).
 
 ## What it demonstrates
