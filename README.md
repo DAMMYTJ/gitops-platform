@@ -109,7 +109,3 @@ You need your own age key: replace the recipient in `infra/tofu/.sops.yaml` and 
 - Decrypted secrets sit in the local, gitignored OpenTofu state.
 - One MySQL instance per environment, with no replication or backups.
 - Images are built locally and imported into k3d; there is no registry or CI pipeline yet (the next project covers that).
-
-## Next
-
-An SRE layer (observability, SLOs, chaos tests) and a secure CI/CD supply chain (image scanning, SBOM, signing) on top of this platform.
