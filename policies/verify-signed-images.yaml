@@ -4,7 +4,7 @@ metadata:
   name: verify-signed-images
 spec:
   validationActions:
-    - Audit
+    - Deny
   failurePolicy: Ignore
   webhookConfiguration:
     timeoutSeconds: 30
