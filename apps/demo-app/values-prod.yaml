@@ -1,13 +1,11 @@
 environment: prod
-
 ingress:
   host: prod.localhost
-
 # Prod runs two copies of the web page and the API
 web:
   replicas: 2
-
+  image: ghcr.io/dammytj/demo-web:sha-cf5b376
 api:
-  image: demo-api:1.1.0
-  version: "1.1.0"
+  image: ghcr.io/dammytj/demo-api:sha-cf5b376
+  version: "sha-cf5b376"
   replicas: 4
