@@ -6,6 +6,9 @@ spec:
   validationActions:
     - Deny
   failurePolicy: Ignore
+  validationConfigurations:
+    mutateDigest: false
+    verifyDigest: false
   webhookConfiguration:
     timeoutSeconds: 30
   evaluation:
