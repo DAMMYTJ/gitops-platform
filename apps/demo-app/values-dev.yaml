@@ -2,7 +2,7 @@ environment: dev
 ingress:
   host: dev.localhost
 web:
-  image: ghcr.io/dammytj/demo-web:sha-84f4ef3
+  image: ghcr.io/dammytj/demo-web:sha-cf5b376
 api:
-  image: ghcr.io/dammytj/demo-api:sha-84f4ef3
-  version: sha-84f4ef3
+  image: ghcr.io/dammytj/demo-api:sha-cf5b376
+  version: sha-cf5b376
