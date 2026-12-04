@@ -1,4 +1,8 @@
 environment: dev
-
 ingress:
   host: dev.localhost
+web:
+  image: ghcr.io/dammytj/demo-web:sha-abbfe77
+api:
+  image: ghcr.io/dammytj/demo-api:sha-abbfe77
+  version: sha-abbfe77
